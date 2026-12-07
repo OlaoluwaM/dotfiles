@@ -2,7 +2,7 @@ node_modules
 .env
 !.envrc
 !.env.example
-!.env.teet
+!.env.test
 .cosine
 claude-contexts
 .claude-contexts
