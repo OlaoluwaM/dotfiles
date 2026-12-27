@@ -547,3 +547,4 @@ alias brain="cd ~/Desktop/digital-brain/ && claude"
 alias brainC="cd ~/Desktop/digital-brain/ && codex"
 
 alias nixosConfig="cd ~/nixos-config"
+alias sf="superfile"
