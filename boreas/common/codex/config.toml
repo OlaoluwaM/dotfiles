@@ -1,4 +1,4 @@
-model = "gpt-6.2-astra"
+model = "gpt-6.3-astra"
 model_reasoning_effort = "high"
 approvals_reviewer = "auto_review"
 service_tier = "default"
@@ -50,6 +50,9 @@ trust_level = "trusted"
 [projects."/home/olaolu/Desktop/dev/galene"]
 trust_level = "trusted"
 
+[projects."/home/olaolu/Desktop/dev/whisper-transcribe"]
+trust_level = "trusted"
+
 [notice.model_migrations]
 "gpt-5.3-codex" = "gpt-5.4"
 
@@ -83,6 +86,7 @@ args = ["mcp", "--host=codex", "--source=gitlens", "--scheme=vscode"]
 
 [tui]
 screen_reader_detection_done = true
+recap_2026_seen = true
 
 [tui.model_availability_nux]
 "gpt-5.5" = 4
