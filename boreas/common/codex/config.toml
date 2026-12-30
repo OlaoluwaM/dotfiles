@@ -53,6 +53,9 @@ trust_level = "trusted"
 [projects."/home/olaolu/Desktop/dev/whisper-transcribe"]
 trust_level = "trusted"
 
+[projects."/home/olaolu/Desktop/dev/cs-curriculum"]
+trust_level = "trusted"
+
 [notice.model_migrations]
 "gpt-5.3-codex" = "gpt-5.4"
 
@@ -87,6 +90,7 @@ args = ["mcp", "--host=codex", "--source=gitlens", "--scheme=vscode"]
 [tui]
 screen_reader_detection_done = true
 recap_2026_seen = true
+copy_on_select = "always"
 
 [tui.model_availability_nux]
 "gpt-5.5" = 4
