@@ -56,6 +56,9 @@ trust_level = "trusted"
 [projects."/home/olaolu/Desktop/dev/cs-curriculum"]
 trust_level = "trusted"
 
+[projects."/home/olaolu/Desktop/dev/nixpkgs"]
+trust_level = "trusted"
+
 [notice.model_migrations]
 "gpt-5.3-codex" = "gpt-5.4"
 
