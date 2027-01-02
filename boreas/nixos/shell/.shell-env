@@ -442,6 +442,23 @@ function nixosSwitch() {
 	fi
 }
 
+function nixosBoot() {
+	if [[ "$PWD" == "$NIX_FLAKE_PATH" ]]; then
+		echo "🔄 Switching NixOS configuration for $NIX_FLAKE_PATH"
+		sudo nixos-rebuild boot --flake "$NIX_FLAKE_PATH#$HOST"
+	else
+		(cd $NIX_FLAKE_PATH && sudo nixos-rebuild boot --flake "$NIX_FLAKE_PATH#$HOST")
+	fi
+
+	if [[ $? -eq 0 ]]; then
+		echo "✅ NixOS configuration booted successfully."
+		return 0
+	else
+		echo "❌ Failed to boot NixOS configuration."
+		return 1
+	fi
+}
+
 # Based off this article https://williamhuster.com/automatically-subtitle-videos/
 source $DOTS/shell/scripts/auto-gen-vid-subtitles.sh
 source $DOTS/shell/scripts/auto-gen-audio-subtitles.sh
